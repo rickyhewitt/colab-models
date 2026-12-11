@@ -1,4 +1,4 @@
-# Colab Models Archive
+# Colab Models Archiver
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rickyhewitt/colab-models/blob/master/download_and_verify.ipynb)
 [![CI](https://github.com/rickyhewitt/colab-models/actions/workflows/ci.yml/badge.svg)](https://github.com/rickyhewitt/colab-models/actions/workflows/ci.yml)

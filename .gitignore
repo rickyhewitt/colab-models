@@ -1,0 +1,15 @@
+# Downloaded model weights & runtimes
+models/*
+!models/.gitkeep
+tools/*
+!tools/.gitkeep
+
+# Generated archive artifacts & logs
+SHA256SUMS.txt
+verify_log.txt
+
+# Jupyter, Python & OS clutter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store

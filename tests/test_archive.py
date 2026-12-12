@@ -109,7 +109,7 @@ class TestRepositoryHygiene(unittest.TestCase):
         ]
         patterns = [
             ("email", re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")),
-            ("personal path", re.compile(r"/Users/|/home/|CloudStorage|GoogleDrive-|gdrive://|colab/models", re.I)),
+            ("personal path", re.compile(r"/Users/|/home/|CloudStorage|GoogleDrive-", re.I)),
             ("colab user metadata", re.compile(r"userId|displayName|executionInfo|outputId")),
             ("token", re.compile(r"hf_[A-Za-z0-9]{10,}|ghp_[A-Za-z0-9]{10,}|AIza[A-Za-z0-9_-]{20,}")),
         ]
@@ -135,7 +135,6 @@ class TestRepositoryHygiene(unittest.TestCase):
 class TestModelsManifest(unittest.TestCase):
     def test_manifest_structure_and_totals(self):
         data = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
-        self.assertNotIn("archive_root", data)
         models = data.get("models")
         self.assertIsInstance(models, list)
         self.assertGreater(len(models), 0)

@@ -6,7 +6,7 @@
 A Google Colab workflow and curated model manifest for downloading, verifying, and smoke-testing a self-contained offline archive of open-weight LLMs (GGUF weights + multimodal `mmproj-F16.gguf` projectors) organized by target system RAM tier, using `llama.cpp` and cryptographic SHA256 checksums.
 
 * **Notebook:** [download_and_verify.ipynb](download_and_verify.ipynb)
-* **Model catalog:** [models.json](models.json) (32 models across 9 RAM tiers, ~723 GiB total)
+* **Model catalog:** [models.json](models.json)
 
 ---
 
@@ -46,19 +46,7 @@ A Google Colab workflow and curated model manifest for downloading, verifying, a
 
 ## Model Catalog (`models.json`)
 
-The included [models.json](models.json) organizes 32 open-weight models by target system memory:
-
-| RAM Tier | Models | Approx. Size |
-| --- | ---: | ---: |
-| `8gb-ram` | 4 | 21.5 GiB |
-| `12gb-ram` | 4 | 31.3 GiB |
-| `16gb-ram` | 5 | 41.8 GiB |
-| `24gb-ram` | 4 | 59.0 GiB |
-| `32gb-ram` | 5 | 91.7 GiB |
-| `48gb-ram` | 3 | 86.9 GiB |
-| `64gb-ram` | 3 | 127.1 GiB |
-| `96gb-ram` | 2 | 121.8 GiB |
-| `128gb-ram` | 2 | 142.1 GiB |
+The included [models.json](models.json) organizes open-weight models by target system memory:
 
 To customize the archive, edit `models.json`—each entry requires `tier`, `slug`, `repo`, `quant`, and `multimodal`:
 
